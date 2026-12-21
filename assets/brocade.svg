@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 140 172">
+  <defs>
+    <g id="bud" stroke="#e6b775" fill="none" stroke-width="1.2">
+      <path d="M0 32C9 9 31 16 31-6 31-23 8-20 6-10 4-3 16 2 17-8M0 32C-9 9-31 16-31-6-31-23-8-20-6-10-4-3-16 2-17-8"/>
+      <path d="M0 27V-9M0 17Q-1 3-15 3 0 16 0 17Q1 3 15 3 0 16 0 17M0-7C-11-15-3-21 0-29 3-21 11-15 0-7Z"/>
+      <path d="M-23-24Q-20-14-7-17-11-29-23-24ZM23-24Q20-14 7-17 11-29 23-24ZM-15 22Q-10 27-7 25-9 17-15 22ZM15 22Q10 27 7 25 9 17 15 22Z"/>
+      <circle r="2" cy="-35" fill="#e6b775"/>
+    </g>
+  </defs>
+  <use xlink:href="#bud" x="35" y="43"/>
+  <use xlink:href="#bud" x="105" y="129"/>
+</svg>

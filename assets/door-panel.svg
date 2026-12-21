@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <!-- Used as a border-image sliced at 120: corners keep their shape and only the straight lines between them stretch. -->
+  <defs>
+    <linearGradient id="gilt" gradientUnits="userSpaceOnUse" x2="150" y2="150">
+      <stop stop-color="#a36b2b"/>
+      <stop offset=".3" stop-color="#ffe2a1"/>
+      <stop offset=".62" stop-color="#c38839"/>
+      <stop offset="1" stop-color="#f3cf8b"/>
+    </linearGradient>
+    <g id="quarter" fill="none" stroke="url(#gilt)">
+      <path d="M5 150V5H150" stroke-width="3"/>
+      <path d="M11 150V11H150" stroke-width="1"/>
+      <path d="M18 150V18H150" stroke-width="1.6"/>
+      <path d="M38 150V61A32 32 0 0 0 61 38H150" stroke-width="4"/>
+      <path d="M46 150V66.7A40 40 0 0 0 66.7 46H150" stroke-width="1.4"/>
+      <path d="M53 150V71M150 53H71" stroke-width=".8"/>
+      <path d="M53 71A47 47 0 0 0 71 53" stroke-width="2" stroke-linecap="round" stroke-dasharray="0 5"/>
+      <path d="M62 108Q64 64 108 62M62 108q-1 9 6 9 5 0 4-5M108 62q9-1 9 6 0 5-5 4" stroke-width="1.5"/>
+      <g fill="url(#gilt)" stroke="none">
+        <path d="M30 21q5 9 0 18-5-9 0-18ZM21 30q9 5 18 0-9-5-18 0Z"/>
+        <path d="M75 75q17 5 19 19-14-2-19-19ZM63 89q11-3 15 6-11 2-15-6ZM89 63q-3 11 6 15 2-11-6-15Z"/>
+        <circle cx="30" cy="30" r="2.4" fill="#7a3f14"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#quarter"/>
+  <use xlink:href="#quarter" transform="matrix(-1 0 0 1 300 0)"/>
+  <use xlink:href="#quarter" transform="matrix(1 0 0 -1 0 300)"/>
+  <use xlink:href="#quarter" transform="rotate(180 150 150)"/>
+</svg>
